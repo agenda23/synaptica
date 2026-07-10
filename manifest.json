@@ -1,0 +1,10 @@
+{
+    "id": "synaptica",
+    "name": "Synaptica",
+    "version": "0.1.0",
+    "minAppVersion": "1.4.0",
+    "description": "自己分析に特化したローカル完結型マインドマッププラグイン。やわらかいUIとワンクリックAI分析で思考の深掘りを支援します。",
+    "author": "Masataka Koguchi",
+    "authorUrl": "",
+    "isDesktopOnly": false
+}

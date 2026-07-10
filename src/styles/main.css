@@ -1,0 +1,83 @@
+@import '@xyflow/react/dist/style.css';
+
+/* ========== キャンバスコンテナ ========== */
+.synaptica-canvas-container {
+    width: 100%;
+    height: 100%;
+    background: var(--background-primary);
+}
+
+/* React Flow のテーマ上書き */
+.react-flow {
+    background: var(--background-primary);
+}
+
+.react-flow__pane {
+    cursor: crosshair;
+}
+
+.react-flow__controls button {
+    background: var(--background-secondary);
+    border-color: var(--background-modifier-border);
+    color: var(--text-normal);
+}
+
+.react-flow__controls button:hover {
+    background: var(--background-modifier-hover);
+}
+
+.react-flow__minimap {
+    background: var(--background-secondary);
+}
+
+/* ========== ノード共通 ========== */
+.synaptica-node-input {
+    text-align: center;
+    background: transparent;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 13px;
+    font-family: var(--font-interface);
+    color: var(--text-normal);
+}
+
+.synaptica-node-input::placeholder {
+    color: var(--text-faint);
+}
+
+/* ========== フローティングメニュー ========== */
+.synaptica-floating-menu {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    display: flex;
+    gap: 8px;
+    pointer-events: none;
+}
+
+.synaptica-floating-menu button {
+    pointer-events: all;
+    background: var(--interactive-accent);
+    color: var(--text-on-accent);
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-family: var(--font-interface);
+    font-size: 13px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+.synaptica-floating-menu button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+.synaptica-floating-menu button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
